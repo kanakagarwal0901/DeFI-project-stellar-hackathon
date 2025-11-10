@@ -1,0 +1,103 @@
+/* src/styles/claim.css */
+
+.claim-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  background: linear-gradient(135deg, #0a0a1a, #1a1a3a);
+  color: white;
+  padding: 2rem;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.claim-card {
+  background: rgba(30, 30, 60, 0.9);
+  padding: 2.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+  width: 90%;
+  max-width: 550px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.claim-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 35px rgba(0, 217, 255, 0.6);
+}
+
+.claim-card h2 {
+  margin-bottom: 1.5rem;
+  color: #00d9ff;
+  font-size: 1.8rem;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.claim-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.claim-input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.03);
+}
+
+.claim-button {
+  background: linear-gradient(90deg, #00d9ff, #007bff);
+  border: none;
+  color: white;
+  padding: 0.9rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  width: 100%;
+  font-weight: bold;
+}
+
+.claim-button:hover {
+  background: linear-gradient(90deg, #007bff, #00d9ff);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.6);
+}
+
+/* ✅ Animated success message */
+.claim-success {
+  margin-top: 1.5rem;
+  color: #00ffcc;
+  font-size: 1.1rem;
+  text-align: center;
+  animation: pulse 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}

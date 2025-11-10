@@ -1,0 +1,98 @@
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: linear-gradient(135deg, #0a0a1a, #1a1a3a);
+  color: white;
+  animation: fadeIn 1s ease-in;
+}
+
+.dashboard-card {
+  width: 80%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 217, 255, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 35px rgba(0, 217, 255, 0.6);
+}
+
+h2 {
+  color: #00d9ff;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #a8a8ff;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.wallet-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.balance {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00ffcc;
+  transition: color 0.5s ease;
+}
+
+.transactions-section {
+  margin-bottom: 2rem;
+}
+
+.transactions-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.transactions-section li {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.6rem;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.transactions-section li:hover {
+  background: rgba(0, 217, 255, 0.2);
+}
+
+.actions-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  background: linear-gradient(90deg, #007bff, #00d9ff);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

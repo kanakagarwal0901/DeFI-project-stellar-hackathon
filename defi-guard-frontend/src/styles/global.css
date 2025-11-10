@@ -1,0 +1,18 @@
+/* Global reset + utilities */
+* { box-sizing: border-box; }
+html,body,#root { height:100%; }
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#f6fbff 0%, #f2f6fb 100%);
+  color:#0b2037;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Containers */
+.main-container {
+  max-width:1100px;
+  margin: 28px auto;
+  padding: 0 20px 60px;
+}

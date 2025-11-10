@@ -1,0 +1,62 @@
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #090921, #141442);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 3rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
+  text-align: center;
+  transition: transform 0.4s ease;
+}
+
+.login-card:hover {
+  transform: scale(1.03);
+}
+
+.login-card h2 {
+  margin-bottom: 1.5rem;
+  color: #00d9ff;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.login-card button {
+  background: linear-gradient(90deg, #007bff, #00d9ff);
+  border: none;
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.login-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.7);
+}
+
+.login-card p {
+  margin-top: 1rem;
+  cursor: pointer;
+  color: #00d9ff;
+  transition: color 0.3s ease;
+}
+
+.login-card p:hover {
+  color: #00ffff;
+}
